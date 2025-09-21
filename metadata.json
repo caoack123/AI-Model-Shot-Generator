@@ -1,0 +1,5 @@
+{
+  "name": "AI Model Shot Generator",
+  "description": "Upload an image of an apparel product and generate professional model shots using AI. Customize your output with various prompts and settings to create the perfect look.",
+  "requestFramePermissions": []
+}
